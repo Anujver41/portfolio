@@ -334,6 +334,44 @@
   .stat .num{ font-family:var(--disp); font-size:36px; font-weight:700; color:var(--amber); }
   .stat .label{ font-family:var(--mono); font-size:11px; color:var(--muted); margin-top:6px; text-transform:uppercase; letter-spacing:.05em;}
 
+  /* EXPERIENCE */
+  .exp-card{
+    background:var(--bg-elev); border:1px solid var(--line); border-radius:var(--radius);
+    padding:30px; margin-bottom:24px; position:relative; overflow:hidden;
+    transition:border-color .3s ease, transform .15s ease, box-shadow .3s ease;
+  }
+  .exp-card:hover{ border-color:#86BC25; box-shadow:0 20px 50px rgba(0,0,0,0.45); }
+  .exp-card::before{
+    content:''; position:absolute; top:0; left:0; height:2px; width:0;
+    background:linear-gradient(90deg, #86BC25, var(--cyan));
+    transition:width .5s ease;
+  }
+  .exp-card:hover::before{ width:100%; }
+  .exp-head{ display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; margin-bottom:14px; }
+  .exp-brand{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+  .deloitte-logo-box{
+    background:#ffffff; border-radius:8px; padding:8px 14px;
+    display:inline-flex; align-items:center; justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,0.25); flex-shrink:0;
+  }
+  .exp-title-wrap h3{ font-family:var(--disp); font-size:21px; font-weight:600; color:var(--ink); }
+  .exp-title-wrap .exp-role{ font-family:var(--mono); font-size:12.5px; color:#86BC25; margin-top:3px; }
+  .exp-status{
+    font-family:var(--mono); font-size:11px; color:#86BC25; border:1px solid rgba(134,188,37,0.35);
+    background:rgba(134,188,37,0.08); padding:5px 11px; border-radius:20px;
+    white-space:nowrap; display:inline-flex; align-items:center; gap:7px;
+  }
+  .exp-status .dot-deloitte{
+    width:6px; height:6px; border-radius:50%; background:#86BC25;
+    box-shadow:0 0 8px #86BC25; animation:pulse 2s infinite ease-in-out;
+  }
+  .exp-meta{ font-family:var(--mono); font-size:11.5px; color:var(--muted-dim); margin-bottom:16px; }
+  .exp-card ul{ list-style:none; }
+  .exp-card li{
+    color:var(--muted); font-size:14px; line-height:1.7; margin-bottom:8px; padding-left:20px; position:relative;
+  }
+  .exp-card li::before{ content:'›'; position:absolute; left:0; color:#86BC25; font-family:var(--mono); }
+
   /* SKILLS */
   .stack-group{ margin-bottom:32px; }
   .stack-group .stack-title{
@@ -668,6 +706,13 @@
       HackNow 2026 Winner (Deloitte × ServiceNow), and a habit of taking systems end to end.
     </p>
     <div class="badges" id="heroBadges">
+      <span class="badge" style="border-color:#86BC25;">
+        <svg width="56" height="13" viewBox="0 0 112 24" aria-label="Deloitte" style="display:inline-block;vertical-align:middle;margin-right:2px;">
+          <text x="0" y="19" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="22" fill="#ffffff" letter-spacing="-0.5">Deloitte</text>
+          <circle cx="96" cy="17" r="3.6" fill="#86BC25"/>
+        </svg>
+        <b>Incoming Intern</b> · Technical Transformation
+      </span>
       <span class="badge" style="border-color:var(--amber);"><span class="chk" style="color:var(--amber);">🏆</span> <b>Winner</b> · HackNow 2026 (Deloitte × ServiceNow)</span>
       <span class="badge"><span class="chk">✓</span> ServiceNow <b>CSA</b> Certified</span>
       <span class="badge"><span class="chk">✓</span> ServiceNow <b>CAD</b> Certified</span>
@@ -700,6 +745,7 @@
 
 <div class="marquee">
   <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item" style="color:#86BC25">● <b>Incoming Intern</b> <span class="sep">·</span> Deloitte Consulting (USI)</span>
     <span class="marquee-item" style="color:var(--amber)">🏆 <b>HackNow 2026 Winner</b> <span class="sep">·</span> Deloitte × ServiceNow</span>
     <span class="marquee-item">Java <span class="sep">·</span> <b>Spring Boot</b></span>
     <span class="marquee-item">ServiceNow <span class="sep">·</span> <b>Flow Designer</b></span>
@@ -756,9 +802,45 @@
   </div>
 </section>
 
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="eyebrow"><span class="node"></span>02 · EXPERIENCE</div>
+  <h2 class="reveal">Where I'm heading next.</h2>
+  <p class="lede reveal">Taking backend engineering and enterprise transformation skills into production.</p>
+
+  <div class="exp-card reveal">
+    <div class="exp-head">
+      <div class="exp-brand">
+        <div class="deloitte-logo-box" title="Deloitte Consulting India Private Limited">
+          <svg width="108" height="24" viewBox="0 0 112 24" role="img" aria-label="Deloitte logo">
+            <text x="2" y="19" font-family="Space Grotesk, Arial, sans-serif" font-weight="700" font-size="22" fill="#000000" letter-spacing="-0.6">Deloitte</text>
+            <circle cx="96" cy="17" r="3.6" fill="#86BC25"/>
+          </svg>
+        </div>
+        <div class="exp-title-wrap">
+          <h3>Deloitte Consulting (USI)</h3>
+          <div class="exp-role">L5 - Intern, Technical Transformation (Incoming)</div>
+        </div>
+      </div>
+      <span class="exp-status"><span class="dot-deloitte"></span>Incoming Intern</span>
+    </div>
+    <div class="exp-meta">Deloitte Consulting India Private Limited · Bengaluru, Karnataka · Jan 2027 – Jul 2027 (26 Weeks)</div>
+    <ul>
+      <li>Selected for the competitive 26-week <strong>Deloitte U.S. India (USI) Internship</strong> in the Technical Transformation practice.</li>
+      <li>Slated to work on enterprise technical transformation initiatives, cloud platforms, and digital client solutions.</li>
+    </ul>
+    <div class="project-tags">
+      <span class="tag" style="border-color:rgba(134,188,37,0.4);color:#86BC25">Deloitte USI</span>
+      <span class="tag">Technical Transformation</span>
+      <span class="tag">Enterprise Platforms</span>
+      <span class="tag">Bengaluru</span>
+    </div>
+  </div>
+</section>
+
 <!-- SKILLS -->
 <section class="section" id="stack">
-  <div class="eyebrow"><span class="node"></span>02 · STACK</div>
+  <div class="eyebrow"><span class="node"></span>03 · STACK</div>
   <h2 class="reveal">What's actually in the toolbox.</h2>
   <p class="lede reveal">No skill-bar percentages — those are theater. Scroll the strip, or check the grouped breakdown below.</p>
 
@@ -806,7 +888,7 @@
 
 <!-- PROJECTS -->
 <section class="section" id="projects">
-  <div class="eyebrow"><span class="node"></span>03 · PROJECTS</div>
+  <div class="eyebrow"><span class="node"></span>04 · PROJECTS</div>
   <h2 class="reveal">Things I've deployed.</h2>
   <p class="lede reveal">Six projects, two platforms — each one modelling a real process end to end instead of stopping at a demo.</p>
 
@@ -924,7 +1006,7 @@
 
 <!-- CERTIFICATIONS -->
 <section class="section" id="certs">
-  <div class="eyebrow"><span class="node"></span>04 · CERTIFICATIONS</div>
+  <div class="eyebrow"><span class="node"></span>05 · CERTIFICATIONS</div>
   <h2 class="reveal">Verified, not just claimed.</h2>
   <div class="cert-grid">
     <div class="cert-card reveal">
@@ -986,7 +1068,7 @@
 
 <!-- CODING PROFILES -->
 <section class="section" id="profiles">
-  <div class="eyebrow"><span class="node"></span>05 · CODING PROFILES</div>
+  <div class="eyebrow"><span class="node"></span>06 · CODING PROFILES</div>
   <h2 class="reveal">The receipts.</h2>
   <p class="lede reveal">Numbers across the platforms I actually grind on.</p>
   <div class="profile-grid">
@@ -999,7 +1081,7 @@
 
 <!-- LEADERSHIP -->
 <section class="section" id="leadership">
-  <div class="eyebrow"><span class="node"></span>06 · LEADERSHIP & ACHIEVEMENTS</div>
+  <div class="eyebrow"><span class="node"></span>07 · LEADERSHIP & ACHIEVEMENTS</div>
   <h2 class="reveal">Process thinking, applied to people too.</h2>
 
   <div class="lead-card reveal">
@@ -1034,7 +1116,7 @@
 
 <!-- CONTACT -->
 <section class="section contact-section" id="contact">
-  <div class="eyebrow"><span class="node"></span>07 · CONTACT</div>
+  <div class="eyebrow"><span class="node"></span>08 · CONTACT</div>
   <h2 class="reveal">Let's build something that runs itself.</h2>
   <div class="contact-term reveal-scale">
     <div class="line"><span class="prompt">$</span>cat contact.json</div>
@@ -1194,7 +1276,7 @@ if(!reduceMotion){
     spotlight.style.setProperty('--sx', e.clientX+'px');
     spotlight.style.setProperty('--sy', e.clientY+'px');
   });
-  document.querySelectorAll('a,.chip,.btn,.project-card,.cert-card,.skill-badge,.logo-icon').forEach(el=>{
+  document.querySelectorAll('a,.chip,.btn,.exp-card,.project-card,.cert-card,.skill-badge,.logo-icon').forEach(el=>{
     el.addEventListener('mouseenter', ()=> gsap.to(dot,{width:34,height:34,background:'rgba(63,208,201,0.15)',duration:.25}));
     el.addEventListener('mouseleave', ()=> gsap.to(dot,{width:14,height:14,background:'transparent',duration:.25}));
   });
@@ -1215,6 +1297,7 @@ tl.to('#tline1', {opacity:1, duration:.4})
 
 /* role rotator */
 const roles = [
+  'Incoming Intern @ Deloitte Consulting (USI)',
   'Backend Developer — Java / Spring Boot',
   'ServiceNow Developer — CSA · CAD',
   'Workflow Automation & REST APIs',
@@ -1424,7 +1507,7 @@ function attachTilt(el, strength){
     gsap.to(el, {rotateY:0, rotateX:0, duration:0.6, ease:'power3.out'});
   });
 }
-document.querySelectorAll('.project-card').forEach(card=> attachTilt(card, 3));
+document.querySelectorAll('.exp-card,.project-card').forEach(card=> attachTilt(card, 3));
 document.querySelectorAll('.cert-card').forEach(card=> attachTilt(card, 4));
 
 /* eyebrow node "execute" pulse when section enters */
@@ -1462,7 +1545,8 @@ gsap.utils.toArray('.eyebrow .node').forEach(node=>{
   closeBtn.addEventListener('click', ()=> togglePanel(false));
 
   const KB = [
-    { kw:['who','about','tell me about','summary','intro'], a:"<b>Anuj Verma</b> is a Computer Science undergrad at Parul University (2023–2027, CGPA 8.12/10), <b>Winner of Deloitte &amp; ServiceNow HackNow 2026</b> 🏆, and a ServiceNow CSA + CAD certified developer. He works across two stacks: backend engineering with <b>Java &amp; Spring Boot</b>, and enterprise workflow automation on <b>ServiceNow</b>. He's solved 1200+ DSA problems and shipped multiple production-grade platforms end to end." },
+    { kw:['who','about','tell me about','summary','intro'], a:"<b>Anuj Verma</b> is an incoming <b>L5 - Intern, Technical Transformation at Deloitte Consulting (USI)</b> (Jan–Jul 2027, Bengaluru), a Computer Science undergrad at Parul University (2023–2027, CGPA 8.12/10), <b>Winner of Deloitte &amp; ServiceNow HackNow 2026</b> 🏆, and a ServiceNow CSA + CAD certified developer. He works across two stacks: backend engineering with <b>Java &amp; Spring Boot</b>, and enterprise workflow automation on <b>ServiceNow</b>." },
+    { kw:['experience','internship','intern','deloitte','work','job'], a:"Anuj is an incoming <b>L5 - Intern, Technical Transformation</b> at <b>Deloitte Consulting (USI)</b> in Bengaluru (Jan 2027 – Jul 2027, 26-week program), where he will work on enterprise technical transformation initiatives, cloud platforms, and digital client solutions. He also won <b>1st Place at Deloitte &amp; ServiceNow HackNow 2026</b>." },
     { kw:['education','degree','college','university','cgpa','school'], a:"He's pursuing a <b>B.Tech in Computer Science</b> at Parul University, Vadodara (2023–2027, CGPA 8.12/10). Before that, he studied at St. Francis School, Pithampur, MP." },
     { kw:['project','projects','built','sentinel','sentinel ai','visa','hacknow','urbanos','campusflow','smart city','chrome extension','agentic','shopping','ecommerce','interview platform','ai platform'], a:"He's built 6 major projects:<br>• <b>AI-Powered Interview Platform</b> (Spring Boot + React + Spring AI) — 40+ REST APIs, Redis, Kafka, Docker<br>• <b>Agentic AI Shopping Intelligence Platform</b> (Spring Boot + React + PostgreSQL) — autonomous NLP shopping agent, 94% intent accuracy, 10,000+ catalog queries<br>• <b>Research Assistant Chrome Extension</b> (Spring Boot + Gemini API) — AI webpage summarizer<br>• 🏆 <b>Sentinel AI — Autonomous Visa Compliance Platform</b> (ServiceNow + LLMs + Now Mobile) — <b>1st Place Winner at Deloitte &amp; ServiceNow HackNow 2026</b>; integrates Twilio, Google Translate API, SEVIS mock API, Advisor Workspace &amp; AI Control Tower<br>• <b>UrbanOS — Smart City Digital Twin</b> (ServiceNow) — automated 4 municipal departments with 10+ workflows, cutting manual work ~60%<br>• <b>CampusFlow 360</b> (ServiceNow) — automated admissions and enrollment with multi-stage approvals" },
     { kw:['certification','certifications','certified','csa','cad','servicenow cert'], a:"He holds <b>ServiceNow CSA</b> (Certified System Administrator) and <b>CAD</b> (Certified Application Developer), plus GeeksforGeeks Advanced Java, a HackerRank Software Engineer Intern cert, ServiceNow's AI Foundation Program, and several ServiceNow micro-certs (Flow Designer, SimStudio, LabX)." },
